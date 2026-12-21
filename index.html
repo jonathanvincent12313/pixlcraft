@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PixlCraft — Studio Pixel Drawing</title>
+  <!-- Font retro dari Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet" />
+  <!-- Menghubungkan ke file CSS eksternal -->
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <div class="container nav">
+      <a href="#" class="logo pixel-font">
+        <div class="logo-icon">
+          <span></span><span></span><span></span>
+          <span></span><span></span><span></span>
+          <span></span><span></span><span></span>
+        </div>
+        PixlCraft
+      </a>
+      <nav class="nav-links">
+        <a href="#fitur">Fitur</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#mulai">Mulai</a>
+      </nav>
+      <a href="#mulai" class="btn btn-primary">Mulai Gambar</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="badge pixel-font">GRATIS DI BROWSER</span>
+          <h1>Gambar <span>Pixel Art</span> Tanpa Ribet.</h1>
+          <p>
+            Buat sprite, ikon retro, dan ilustrasi 8-bit langsung dari browser kamu.
+            Simpan sebagai PNG tajam atau bagikan ke komunitas kreator pixel.
+          </p>
+          <div class="hero-actions">
+            <a href="#mulai" class="btn btn-primary">Buka Canvas</a>
+            <a href="#galeri" class="btn btn-secondary">Lihat Karya</a>
+          </div>
+        </div>
+
+        <!-- Preview Canvas Pixel (dibuat murni dengan CSS Grid) -->
+        <div class="canvas-card">
+          <div class="canvas-topbar pixel-font">
+            <div class="dots">
+              <span class="dot-r"></span>
+              <span class="dot-y"></span>
+              <span class="dot-g"></span>
+            </div>
+            <span>heart.pxl (8x8)</span>
+          </div>
+
+          <div class="pixel-grid">
+            <!-- Baris 1 -->
+            <div class="px"></div><div class="px"></div><div class="px"></div><div class="px"></div>
+            <div class="px"></div><div class="px"></div><div class="px"></div><div class="px"></div>
+            <!-- Baris 2 -->
+            <div class="px"></div><div class="px p-r"></div><div class="px p-r"></div><div class="px"></div>
+            <div class="px"></div><div class="px p-r"></div><div class="px p-r"></div><div class="px"></div>
+            <!-- Baris 3 -->
+            <div class="px p-r"></div><div class="px p-w"></div><div class="px p-r"></div><div class="px p-r"></div>
+            <div class="px p-r"></div><div class="px p-r"></div><div class="px p-d"></div><div class="px p-d"></div>
+            <!-- Baris 4 -->
+            <div class="px p-r"></div><div class="px p-r"></div><div class="px p-r"></div><div class="px p-r"></div>
+            <div class="px p-r"></div><div class="px p-r"></div><div class="px p-d"></div><div class="px p-d"></div>
+            <!-- Baris 5 -->
+            <div class="px"></div><div class="px p-r"></div><div class="px p-r"></div><div class="px p-r"></div>
+            <div class="px p-r"></div><div class="px p-d"></div><div class="px p-d"></div><div class="px"></div>
+            <!-- Baris 6 -->
+            <div class="px"></div><div class="px"></div><div class="px p-r"></div><div class="px p-r"></div>
+            <div class="px p-d"></div><div class="px p-d"></div><div class="px"></div><div class="px"></div>
+            <!-- Baris 7 -->
+            <div class="px"></div><div class="px"></div><div class="px"></div><div class="px p-r"></div>
+            <div class="px p-d"></div><div class="px"></div><div class="px"></div><div class="px"></div>
+            <!-- Baris 8 -->
+            <div class="px"></div><div class="px"></div><div class="px"></div><div class="px"></div>
+            <div class="px"></div><div class="px"></div><div class="px"></div><div class="px"></div>
+          </div>
+
+          <div class="palette">
+            <div class="swatch" style="background: #e53170;"></div>
+            <div class="swatch" style="background: #ff8906;"></div>
+            <div class="swatch" style="background: #00f5d4;"></div>
+            <div class="swatch" style="background: #ffd6e5;"></div>
+            <div class="swatch" style="background: #9b1b4a;"></div>
+            <div class="swatch" style="background: #fffffe;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fitur -->
+    <section id="fitur" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Fitur Utama</h2>
+          <p>Semua yang kamu butuhkan untuk menggambar pixel art dari ukuran 8x8 sampai 128x128.</p>
+        </div>
+
+        <div class="features-grid">
+          <div class="card">
+            <div class="card-icon bg-orange">✏️</div>
+            <h3>Alat Presisi</h3>
+            <p>Dilengkapi pensil, penghapus, fill bucket, eyedropper, dan mode mirror simetris.</p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon bg-pink">🎨</div>
+            <h3>Palet Retro</h3>
+            <p>Pilih palet warna siap pakai atau simpan kombinasi warna favoritmu sendiri.</p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon bg-cyan">💾</div>
+            <h3>Ekspor Tajam</h3>
+            <p>Unduh hasil gambar sebagai PNG dengan resolusi diperbesar tanpa blur.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galeri -->
+    <section id="galeri" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Galeri Komunitas</h2>
+          <p>Beberapa contoh karya pixel art yang dibuat oleh para pengguna.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="art-item">
+            <div class="art-preview">👾</div>
+            <div class="art-info">
+              <h4>Space Bug</h4>
+              <span>oleh @raka_px</span>
+            </div>
+          </div>
+          <div class="art-item">
+            <div class="art-preview">⚔️</div>
+            <div class="art-info">
+              <h4>Iron Sword</h4>
+              <span>oleh @nina8bit</span>
+            </div>
+          </div>
+          <div class="art-item">
+            <div class="art-preview">🧪</div>
+            <div class="art-info">
+              <h4>Mana Potion</h4>
+              <span>oleh @dimasart</span>
+            </div>
+          </div>
+          <div class="art-item">
+            <div class="art-preview">🏰</div>
+            <div class="art-info">
+              <h4>Night Keep</h4>
+              <span>oleh @sari_dev</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section id="mulai" class="section">
+      <div class="container">
+        <div class="cta-box">
+          <h2>Siap Bikin Karya Pertamamu?</h2>
+          <p>Tidak perlu install aplikasi. Cukup klik tombol di bawah dan mulai letakkan pixel pertamamu.</p>
+          <a href="pixel.html" class="btn btn-primary">Mulai Menggambar Sekarang</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 PixlCraft. Dibuat untuk para kreator pixel art.</p>
+    </div>
+  </footer>
+
+<script src="index.js"></script>
+</body>
+</html>
